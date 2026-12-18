@@ -1,0 +1,14 @@
+name=input("Enter Your Name : ")
+age=int(input("Enter Your Age : "))
+Status=input("Are You Student: ")
+print("your name is : ",name)
+if Status.strip().lower() == "yes":
+    print("your status: you are  student ")
+else :
+    print("your status: you are not student ")
+print("your age: ",age)   
+if age>17:
+     print ("you are Adult")
+else:
+    print ("you are young ")
+    
