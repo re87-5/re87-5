@@ -1,0 +1,6 @@
+num=int(input("Enter the multiplication table for any number you want:"))  
+
+num1=int(input ("Enter the highest number to multiply by:"))  
+
+for i in range(num1+1):
+    print (f"{i}×{num}={i*num}")
